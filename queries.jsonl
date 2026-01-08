@@ -1,0 +1,100 @@
+{"_id": "q1", "text": "Can you give me an introduction to healthcare?"}
+{"_id": "q2", "text": "Can you give me an introduction to finance?"}
+{"_id": "q3", "text": "Can you give me an introduction to travel?"}
+{"_id": "q4", "text": "Can you give me an introduction to cloud computing?"}
+{"_id": "q5", "text": "Can you give me an introduction to cybersecurity?"}
+{"_id": "q6", "text": "Can you give me an introduction to data science?"}
+{"_id": "q7", "text": "Can you give me an introduction to climate change?"}
+{"_id": "q8", "text": "Can you give me an introduction to renewable energy?"}
+{"_id": "q9", "text": "Can you give me an introduction to e-commerce?"}
+{"_id": "q10", "text": "Can you give me an introduction to machine learning?"}
+{"_id": "q11", "text": "What are the fundamentals of healthcare?"}
+{"_id": "q12", "text": "What are the fundamentals of finance?"}
+{"_id": "q13", "text": "What are the fundamentals of travel?"}
+{"_id": "q14", "text": "What are the fundamentals of cloud computing?"}
+{"_id": "q15", "text": "What are the fundamentals of cybersecurity?"}
+{"_id": "q16", "text": "What are the fundamentals of data science?"}
+{"_id": "q17", "text": "What are the fundamentals of climate change?"}
+{"_id": "q18", "text": "What are the fundamentals of renewable energy?"}
+{"_id": "q19", "text": "What are the fundamentals of e-commerce?"}
+{"_id": "q20", "text": "What are the fundamentals of machine learning?"}
+{"_id": "q21", "text": "What should a beginner know about healthcare?"}
+{"_id": "q22", "text": "What should a beginner know about finance?"}
+{"_id": "q23", "text": "What should a beginner know about travel?"}
+{"_id": "q24", "text": "What should a beginner know about cloud computing?"}
+{"_id": "q25", "text": "What should a beginner know about cybersecurity?"}
+{"_id": "q26", "text": "What should a beginner know about data science?"}
+{"_id": "q27", "text": "What should a beginner know about climate change?"}
+{"_id": "q28", "text": "What should a beginner know about renewable energy?"}
+{"_id": "q29", "text": "What should a beginner know about e-commerce?"}
+{"_id": "q30", "text": "What should a beginner know about machine learning?"}
+{"_id": "q31", "text": "What are the core concepts in healthcare?"}
+{"_id": "q32", "text": "What are the core concepts in finance?"}
+{"_id": "q33", "text": "What are the core concepts in travel?"}
+{"_id": "q34", "text": "What are the core concepts in cloud computing?"}
+{"_id": "q35", "text": "What are the core concepts in cybersecurity?"}
+{"_id": "q36", "text": "What are the core concepts in data science?"}
+{"_id": "q37", "text": "What are the core concepts in climate change?"}
+{"_id": "q38", "text": "What are the core concepts in renewable energy?"}
+{"_id": "q39", "text": "What are the core concepts in e-commerce?"}
+{"_id": "q40", "text": "What are the core concepts in machine learning?"}
+{"_id": "q41", "text": "Can you summarize healthcare basics in plain language?"}
+{"_id": "q42", "text": "Can you summarize finance basics in plain language?"}
+{"_id": "q43", "text": "Can you summarize travel basics in plain language?"}
+{"_id": "q44", "text": "Can you summarize cloud computing basics in plain language?"}
+{"_id": "q45", "text": "Can you summarize cybersecurity basics in plain language?"}
+{"_id": "q46", "text": "Can you summarize data science basics in plain language?"}
+{"_id": "q47", "text": "Can you summarize climate change basics in plain language?"}
+{"_id": "q48", "text": "Can you summarize renewable energy basics in plain language?"}
+{"_id": "q49", "text": "Can you summarize e-commerce basics in plain language?"}
+{"_id": "q50", "text": "Can you summarize machine learning basics in plain language?"}
+{"_id": "q51", "text": "How would you describe healthcare at a high level?"}
+{"_id": "q52", "text": "How would you describe finance at a high level?"}
+{"_id": "q53", "text": "How would you describe travel at a high level?"}
+{"_id": "q54", "text": "How would you describe cloud computing at a high level?"}
+{"_id": "q55", "text": "How would you describe cybersecurity at a high level?"}
+{"_id": "q56", "text": "How would you describe data science at a high level?"}
+{"_id": "q57", "text": "How would you describe climate change at a high level?"}
+{"_id": "q58", "text": "How would you describe renewable energy at a high level?"}
+{"_id": "q59", "text": "How would you describe e-commerce at a high level?"}
+{"_id": "q60", "text": "How would you describe machine learning at a high level?"}
+{"_id": "q61", "text": "What are the key elements of healthcare?"}
+{"_id": "q62", "text": "What are the key elements of finance?"}
+{"_id": "q63", "text": "What are the key elements of travel?"}
+{"_id": "q64", "text": "What are the key elements of cloud computing?"}
+{"_id": "q65", "text": "What are the key elements of cybersecurity?"}
+{"_id": "q66", "text": "What are the key elements of data science?"}
+{"_id": "q67", "text": "What are the key elements of climate change?"}
+{"_id": "q68", "text": "What are the key elements of renewable energy?"}
+{"_id": "q69", "text": "What are the key elements of e-commerce?"}
+{"_id": "q70", "text": "What are the key elements of machine learning?"}
+{"_id": "q71", "text": "What are the main building blocks of healthcare?"}
+{"_id": "q72", "text": "What are the main building blocks of finance?"}
+{"_id": "q73", "text": "What are the main building blocks of travel?"}
+{"_id": "q74", "text": "What are the main building blocks of cloud computing?"}
+{"_id": "q75", "text": "What are the main building blocks of cybersecurity?"}
+{"_id": "q76", "text": "What are the main building blocks of data science?"}
+{"_id": "q77", "text": "What are the main building blocks of climate change?"}
+{"_id": "q78", "text": "What are the main building blocks of renewable energy?"}
+{"_id": "q79", "text": "What are the main building blocks of e-commerce?"}
+{"_id": "q80", "text": "What are the main building blocks of machine learning?"}
+{"_id": "q81", "text": "What are the essential ideas behind healthcare?"}
+{"_id": "q82", "text": "What are the essential ideas behind finance?"}
+{"_id": "q83", "text": "What are the essential ideas behind travel?"}
+{"_id": "q84", "text": "What are the essential ideas behind cloud computing?"}
+{"_id": "q85", "text": "What are the essential ideas behind cybersecurity?"}
+{"_id": "q86", "text": "What are the essential ideas behind data science?"}
+{"_id": "q87", "text": "What are the essential ideas behind climate change?"}
+{"_id": "q88", "text": "What are the essential ideas behind renewable energy?"}
+{"_id": "q89", "text": "What are the essential ideas behind e-commerce?"}
+{"_id": "q90", "text": "What are the essential ideas behind machine learning?"}
+{"_id": "q91", "text": "What are the foundational principles of healthcare?"}
+{"_id": "q92", "text": "What are the foundational principles of finance?"}
+{"_id": "q93", "text": "What are the foundational principles of travel?"}
+{"_id": "q94", "text": "What are the foundational principles of cloud computing?"}
+{"_id": "q95", "text": "What are the foundational principles of cybersecurity?"}
+{"_id": "q96", "text": "What are the foundational principles of data science?"}
+{"_id": "q97", "text": "What are the foundational principles of climate change?"}
+{"_id": "q98", "text": "What are the foundational principles of renewable energy?"}
+{"_id": "q99", "text": "What are the foundational principles of e-commerce?"}
+{"_id": "q100", "text": "What are the foundational principles of machine learning?"}
